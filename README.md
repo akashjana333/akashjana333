@@ -13,4 +13,4 @@ B.Tech CSE student at GCELT, Kolkata.
 - AI-assisted product building
 
 ## Connect
-- LinkedIn: https://www.linkedin.com/in/akash-jana-ab0438284
+- LinkedIn: https://www.linkedin.com/in/akashjana333
