@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Akash Jana
 
-<!--
-**akashjana333/akashjana333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at GCELT, Kolkata.
 
-Here are some ideas to get you started:
+## Currently learning
+- C++ and DSA
+- HTML, CSS and JavaScript
+- Core CS subjects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Web development
+- Android apps
+- AI-assisted product building
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/akash-jana-ab0438284
